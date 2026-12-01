@@ -1,0 +1,513 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Arvie John Ramos | Portfolio</title>
+
+<style>
+
+/* GENERAL DESIGN */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1220;
+    color: white;
+    line-height: 1.7;
+}
+
+header {
+    background: #111c2e;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 9%;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #55d6be;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    color: #55d6be;
+}
+
+#menuBtn {
+    display: none;
+    background: none;
+    color: white;
+    border: none;
+    font-size: 25px;
+}
+
+/* HOME */
+
+section {
+    padding: 80px 10%;
+    scroll-margin-top: 70px;
+}
+
+.home {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+}
+
+.home-content {
+    max-width: 700px;
+}
+
+.welcome {
+    color: #55d6be;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.home h1 {
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.home h1 span {
+    color: #55d6be;
+}
+
+.home h3 {
+    color: #78a9ff;
+    font-size: 23px;
+}
+
+.home p {
+    color: #b8c5d6;
+    margin: 20px 0;
+}
+
+.btn {
+    display: inline-block;
+    background: #55d6be;
+    color: #071923;
+    padding: 11px 23px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* SECTION TITLES */
+
+.title {
+    font-size: 32px;
+    color: #55d6be;
+    margin-bottom: 25px;
+}
+
+/* ABOUT */
+
+section p {
+    color: #b8c5d6;
+}
+
+.details {
+    background: #111c2e;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 8px;
+    border: 1px solid #26364f;
+}
+
+.details p {
+    margin: 10px 0;
+}
+
+/* SKILLS AND PROJECTS */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: #111c2e;
+    border: 1px solid #26364f;
+    padding: 25px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #55d6be;
+}
+
+.card h3 {
+    color: #55d6be;
+    margin-bottom: 10px;
+}
+
+.card span {
+    display: inline-block;
+    color: #78a9ff;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+/* CONTACT */
+
+.contact-box {
+    background: #111c2e;
+    border: 1px solid #26364f;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+.contact-box p {
+    margin: 12px 0;
+}
+
+.contact-box a {
+    color: #55d6be;
+    text-decoration: none;
+}
+
+/* FOOTER */
+
+footer {
+    background: #111c2e;
+    text-align: center;
+    padding: 22px;
+    color: #b8c5d6;
+    font-size: 14px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 15px 7%;
+    }
+
+    #menuBtn {
+        display: block;
+    }
+
+    .navbar ul {
+        display: none;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background: #111c2e;
+        flex-direction: column;
+        padding: 20px 7%;
+    }
+
+    .navbar ul.active {
+        display: flex;
+    }
+
+    .home h1 {
+        font-size: 32px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 65px 7%;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+<nav class="navbar">
+
+    <div class="logo">AR<span>.</span></div>
+
+    <button id="menuBtn">☰</button>
+
+    <ul id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+</nav>
+</header>
+
+<main>
+
+<!-- HOME SECTION -->
+
+<section id="home" class="home">
+
+<div class="home-content">
+
+    <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+    <h1>Hello, I'm <span>Arvie John Ramos</span></h1>
+
+    <h3>Information Technology Student</h3>
+
+    <p>
+        A fourth-year Bachelor of Science in Information
+        Technology student at West Visayas State University
+        – Lambunao Campus. Passionate about technology,
+        programming, and web development.
+    </p>
+
+    <a href="#about" class="btn">Learn More</a>
+
+</div>
+
+</section>
+
+<!-- ABOUT SECTION -->
+
+<section id="about">
+
+    <h2 class="title">About Me</h2>
+
+    <p>
+        My name is Arvie John Ramos. I am a fourth-year
+        Bachelor of Science in Information Technology
+        student at West Visayas State University –
+        Lambunao Campus.
+    </p>
+
+    <p>
+        I am interested in learning new technologies,
+        developing systems, and improving my programming
+        skills. My goal is to become a skilled IT
+        professional and gain valuable experience
+        in the technology industry.
+    </p>
+
+    <div class="details">
+
+        <p><strong>Name:</strong> Arvie John Ramos</p>
+
+        <p><strong>Course:</strong> BS Information Technology</p>
+
+        <p><strong>Year Level:</strong> Fourth Year</p>
+
+        <p><strong>School:</strong> West Visayas State University – Lambunao Campus</p>
+
+        <p><strong>Interests:</strong> Programming, Web Development, Animation</p>
+
+    </div>
+
+</section>
+
+<!-- SKILLS SECTION -->
+
+<section id="skills">
+
+    <h2 class="title">Technical Skills</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>HTML5</h3>
+            <p>Creating and structuring web pages.</p>
+        </div>
+
+        <div class="card">
+            <h3>CSS3</h3>
+            <p>Designing and styling responsive websites.</p>
+        </div>
+
+        <div class="card">
+            <h3>JavaScript</h3>
+            <p>Adding interactive features to websites.</p>
+        </div>
+
+        <div class="card">
+            <h3>Python</h3>
+            <p>Learning programming and problem solving.</p>
+        </div>
+
+        <div class="card">
+            <h3>MySQL</h3>
+            <p>Understanding database management.</p>
+        </div>
+
+        <div class="card">
+            <h3>Git and GitHub</h3>
+            <p>Managing and sharing source code.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROJECTS SECTION -->
+
+<section id="projects">
+
+    <h2 class="title">Featured Projects</h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>Personal Portfolio</h3>
+
+            <p>
+                A personal website that presents my
+                background, skills, and achievements.
+            </p>
+
+            <span>HTML | CSS | JavaScript</span>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Academic Project</h3>
+
+            <p>
+                A school project demonstrating my
+                knowledge and technical skills in IT.
+            </p>
+
+            <span>Programming | Development</span>
+
+        </div>
+
+        <div class="card">
+
+            <h3>System Development</h3>
+
+            <p>
+                A system project designed to provide
+                solutions to real-world problems.
+            </p>
+
+            <span>Database | Programming</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT SECTION -->
+
+<section id="contact">
+
+    <h2 class="title">Contact Me</h2>
+
+    <p>
+        Thank you for visiting my portfolio.
+        Feel free to contact me for questions,
+        opportunities, and collaboration.
+    </p>
+
+    <div class="contact-box">
+
+        <p>
+            <strong>Email:</strong>
+            <a href="ramosarviejohn@email.com">ramosarviejohn@gmail.com</a>
+        </p>
+
+        <p>
+            <strong>Facebook:</strong>
+            <a href="#">Arvie John Ramos</a>
+        </p>
+
+        
+
+        <p><strong>Location:</strong> Philippines</p>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2026 Arvie John Ramos |
+        Personal Portfolio
+    </p>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", function() {
+
+    navLinks.classList.toggle("active");
+
+    if (navLinks.classList.contains("active")) {
+        menuBtn.textContent = "✕";
+    } else {
+        menuBtn.textContent = "☰";
+    }
+
+});
+
+document.querySelectorAll("#navLinks a").forEach(function(link) {
+
+    link.addEventListener("click", function() {
+
+        navLinks.classList.remove("active");
+        menuBtn.textContent = "☰";
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
